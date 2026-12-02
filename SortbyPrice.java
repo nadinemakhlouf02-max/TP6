@@ -1,0 +1,11 @@
+package TechSttoreTP4;
+
+import java.util.Comparator;
+
+public class SortbyPrice implements Comparator<Element> {
+
+    @Override
+    public int compare(Element a, Element b) {
+        return Double.compare(a.getPrixArticle(), b.getPrixArticle());
+    }
+}
